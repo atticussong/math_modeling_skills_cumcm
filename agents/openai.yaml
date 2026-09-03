@@ -1,0 +1,7 @@
+interface:
+  display_name: "CUMCM Math-First Workflow"
+  short_description: "数学优先的国赛建模、实验与论文总流程"
+  default_prompt: "Use $cumcm-math-first-workflow to run a formal, math-first CUMCM modeling workflow for this problem."
+
+policy:
+  allow_implicit_invocation: true

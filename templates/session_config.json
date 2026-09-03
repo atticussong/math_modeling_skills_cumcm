@@ -1,0 +1,20 @@
+{
+  "schema_version": 1,
+  "competition": {
+    "name": "全国大学生数学建模竞赛",
+    "year": null,
+    "problem_id": null,
+    "official_rules_verified": false,
+    "unverified_items": []
+  },
+  "defaults": {
+    "language": "Python",
+    "paper_language": "中文",
+    "run_standard": "submission",
+    "math_first": true
+  },
+  "questions": [],
+  "current_focus": null,
+  "global_blockers": [],
+  "updated_at": null
+}

@@ -1,0 +1,25 @@
+{
+  "schema_version": 1,
+  "question_id": "Q1",
+  "gate_id": "A0",
+  "stage": "竞赛规则核验",
+  "verdict": "PENDING",
+  "checks": [
+    {
+      "id": "topic-coverage",
+      "requirement": "当前阶段覆盖题目和本阶段要求",
+      "verdict": "PENDING",
+      "evidence": []
+    },
+    {
+      "id": "no-drift",
+      "requirement": "当前阶段没有偏离题意或遗漏约束",
+      "verdict": "PENDING",
+      "evidence": []
+    }
+  ],
+  "failures": [],
+  "invalidated_by": [],
+  "checked_by": null,
+  "checked_at": null
+}
